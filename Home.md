@@ -7,6 +7,8 @@ For normal bot user docs, please see [our website](https://cakebot.club).
 ### Developer Docs License
 
 ```
+This is free and unencumbered documentation released into the public domain.
+
 Anyone is free to copy, modify, publish, use, compile, sell, or
 distribute this wiki, either in source code form or as visible Markdown,
 for any purpose, commercial or non-commercial, and by any means.
