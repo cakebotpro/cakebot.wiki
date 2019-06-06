@@ -21,3 +21,5 @@ successors. We intend this dedication to be an overt act of
 relinquishment in perpetuity of all present and future rights to this
 wiki under copyright law.
 ```
+
+**The above license ONLY APPLIES TO THIS WIKI!**
