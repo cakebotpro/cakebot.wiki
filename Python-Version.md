@@ -1,0 +1,1 @@
+To develop the bot, you will NEED Python `v3.6.x`.
