@@ -1,2 +1,1 @@
-Welcome to the cakebot wiki!
-Please see other pages.
+Welcome to the Cakebot dev docs.
