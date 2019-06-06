@@ -7,6 +7,8 @@ Please run this in a terminal:
 python3.6 -m pip install --upgrade --user -r requirements.txt
 ```
 
+If this fails, check that you have [pip](https://pip.pypa.io/en/stable/) installed for your [Python version](https://github.com/cakebotpro/cakebot/wiki/Python-Version).
+
 ## Adding
 
 You can use this format to add it to our `requirements.txt`:
