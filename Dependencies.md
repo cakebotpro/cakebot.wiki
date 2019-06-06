@@ -1,3 +1,5 @@
+You will need to install dependencies (see section below) before you can start developing, so your IDE can assist you in development.
+
 ## Installing
 
 Please run this in a terminal:
