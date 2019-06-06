@@ -1,0 +1,1 @@
+Regular documentation can be found [here](https://cakebot.club).
