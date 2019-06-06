@@ -1,1 +1,1 @@
-To develop the bot, you will NEED Python `v3.6.x`.
+To develop the bot, you **will need** to have Python `v3.6.x` installed.
