@@ -1,0 +1,1 @@
+We ask that all contributors please follow [this guide](https://github.com/cakebotpro/cakebot/blob/master/.github/CODE_OF_CONDUCT.md) to make life easier for everyone.
