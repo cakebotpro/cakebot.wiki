@@ -4,7 +4,8 @@ If you are looking to contribute, or just want other developer info, you are in 
 
 For normal bot user docs, please see [our website](https://cakebot.club).
 
-## Developer Docs License
+### Developer Docs License
+
 ```
 Anyone is free to copy, modify, publish, use, compile, sell, or
 distribute this wiki, either in source code form or as visible Markdown,
