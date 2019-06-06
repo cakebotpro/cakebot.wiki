@@ -22,4 +22,4 @@ relinquishment in perpetuity of all present and future rights to this
 wiki under copyright law.
 ```
 
-**The above license ONLY APPLIES TO THIS WIKI!**
+> **The above license ONLY APPLIES TO THIS WIKI!**
