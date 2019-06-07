@@ -6,7 +6,7 @@ Normally, you will need to comment out the `+report` command's code, and its Git
 
 > Note: If you are not developing any features related to the `github` module, use the instructions above and skip to [here](#discord). Otherwise, read the next few sentences.
 
-If you really must use it, instead of commenting it out, follow [this guide to creating a personal access token](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line#creating-a-token) (make sure you add `gist` and `repo:public_repo` permissions at the very least), then add the generated token to the **second line** of your `tokens.txt` file.
+If you really must use it, instead of commenting it out, follow [this guide to creating a personal access token](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line#creating-a-token) (make sure you add `gist` and `repo:public_repo` permissions at the very least), then paste the generated token into the **second line** of your `tokens.txt` file.
 
 ## Discord
 
