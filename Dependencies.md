@@ -16,7 +16,7 @@ You can use this format to add it to our `requirements.txt`:
 name-of-package-on-pypi==version
 ```
 
-## pypirc
+## `~/.pypirc`
 
 > Only follow this section if you know what you are doing.
 
