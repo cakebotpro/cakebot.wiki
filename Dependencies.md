@@ -15,3 +15,19 @@ You can use this format to add it to our `requirements.txt`:
 ```none
 name-of-package-on-pypi==version
 ```
+
+## pypirc
+
+> Only follow this section if you know what you are doing.
+
+Since we employ [our own private PyPI server](https://cakebot.mycloudrepo.io), you may need to create a `~/.pypirc` file on your computer.
+Here is a template:
+```ini
+[distutils]
+index-servers =
+  cakebotcloudrepo
+  pypi
+
+[cakebotcloudrepo]
+repository: https://cakebot.mycloudrepo.io/repositories/py
+```
