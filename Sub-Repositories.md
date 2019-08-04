@@ -7,3 +7,5 @@ Cakebot owns and maintains the following repositories/forks:
 * [crime](https://github.com/cakebotpro/crime) - Wrapper for FBI crime API
 * [factdata](https://github.com/cakebotpro/factdata) - Wrapper for cool fact API
 * [wordcloud](https://github.com/cakebotpro/wordcloud) - Module for creating word clouds from Discord message history
+* [HypixelApiWrapper](https://github.com/cakebotpro/HypixelApiWrapper) - Hypixel API client.
+* [SteamStatus](https://github.com/cakebotpro/SteamStatus) - Steam status API wrapper.
