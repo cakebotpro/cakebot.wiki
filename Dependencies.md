@@ -2,9 +2,11 @@ You will need to install dependencies (see section below) before you can start d
 
 ## Installing
 
+Note: you may want to [create a `virtualenv` first](https://github.com/cakebotpro/cakebot/wiki/Virtual-Environments#create-virtualenv).
+
 Please run this in a terminal:
 ```none
-python3.6 -m pip install --upgrade --user -r requirements.txt
+python3.7 -m pip install --upgrade --user -r requirements.txt
 ```
 
 If this fails, check that you have [pip](https://pip.pypa.io/en/stable/) installed for your [Python version](https://github.com/cakebotpro/cakebot/wiki/Python-Version).
@@ -25,9 +27,9 @@ Here is a template:
 ```ini
 [distutils]
 index-servers =
-  cakebotcloudrepo
+  cakebot
   pypi
 
-[cakebotcloudrepo]
+[cakebot]
 repository: https://cakebot.mycloudrepo.io/repositories/py
 ```
