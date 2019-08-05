@@ -1,4 +1,4 @@
-# The gist
+## The gist
 
 This document explains why some users can execute special commands that others cannot.
 These permissions are given to trusted users by administrators.
