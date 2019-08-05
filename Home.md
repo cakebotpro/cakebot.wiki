@@ -1,9 +1,9 @@
 Welcome to the Cakebot developer docs.
 
-If you are looking to contribute, or just want other developer info, you are in the right place.
+**If you are looking to contribute, or just want other developer info, you are in the right place.**
 From here, you should select a page from the sidebar to the right of this text to get started.
 
-For normal bot user docs, please see [our website](https://cakebot.club).
+**For normal bot user docs, please see [our website](https://cakebot.club).**
 
 ### Developer Docs License
 
