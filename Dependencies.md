@@ -2,7 +2,7 @@ You will need to install dependencies (see section below) before you can start d
 
 ## Installing
 
-Note: you may want to [create a `virtualenv` first](https://github.com/cakebotpro/cakebot/wiki/Virtual-Environments#create-virtualenv).
+> Note: you may want to [create a `virtualenv` first](https://github.com/cakebotpro/cakebot/wiki/Virtual-Environments#create-virtualenv).
 
 Please run this in a terminal:
 ```none
