@@ -31,5 +31,5 @@ index-servers =
   pypi
 
 [cakebot]
-repository: https://cakebot.mycloudrepo.io/repositories/py
+repository: https://rdil.mycloudrepo.io/repositories/cakebot
 ```
