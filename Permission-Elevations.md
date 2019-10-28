@@ -9,5 +9,5 @@ The contributor permission is given to trusted/active contributors. This include
 
 ## Administrator permissions
 
-The administrator permission is only given to users who have proven to be fully dedicated to the life of the bot.
+The administrator permission is only given to users who have proven to be fully dedicated to the bot.
 Administrators may run all commands that exist.
