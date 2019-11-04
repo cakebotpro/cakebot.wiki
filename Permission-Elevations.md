@@ -5,7 +5,7 @@ These permissions are given to trusted users by administrators.
 
 ## Contributor permissions
 
-The contributor permission is given to trusted/active contributors. This includes all repositories in the [Cakebotpro GitHub organization](https://github.com/cakebotpro).
+The contributor permission is given to trusted/active contributors. This includes all repositories in the [`@cakebotpro` GitHub organization](https://github.com/cakebotpro).
 
 ## Administrator permissions
 
