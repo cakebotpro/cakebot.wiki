@@ -18,11 +18,13 @@ You can use this format to add it to our `requirements.txt`:
 name-of-package-on-pypi==version
 ```
 
-## `~/.pypirc`
+## Staff Section
+
+### `~/.pypirc`
 
 > Only follow this section if you know what you are doing.
+> Since we employ [our own private PyPI server](https://cakebot.mycloudrepo.io), you may need to create a [`~/.pypirc` file](https://truveris.github.io/articles/configuring-pypirc/) on your computer.
 
-Since we employ [our own private PyPI server](https://cakebot.mycloudrepo.io), you may need to create a [`~/.pypirc` file](https://truveris.github.io/articles/configuring-pypirc/) on your computer.
 Here is a template:
 ```ini
 [distutils]
