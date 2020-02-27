@@ -4,7 +4,7 @@ Want to run the bot in a Virtual Environment (`virtualenv`)?  This guide will te
 
 ## What provider should I use?
 
-We suggest `virtualenv` rather then `pipenv` or `venv`.
+We require `virtualenv` rather then `pipenv` or `venv`.
 
 ## Create virtualenv
 
