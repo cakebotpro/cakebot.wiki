@@ -6,7 +6,7 @@ You will need to install dependencies (see section below) before you can start d
 
 Please run this in a terminal:
 ```none
-python3.7 -m pip install --upgrade --user -r requirements.txt
+make deps
 ```
 
 If this fails, check that you have [pip](https://pip.pypa.io/en/stable/) installed for your [Python version](https://github.com/cakebotpro/cakebot/wiki/Python-Version).
