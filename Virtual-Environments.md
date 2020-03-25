@@ -1,10 +1,10 @@
 # Virtual Environments
 
-Want to run the bot in a Virtual Environment (`virtualenv`)?  This guide will tell you how to do that.
+Want to run the bot in a Virtual Environment (`virtualenv`)? This guide will tell you how to do that.
 
 ## What provider should I use?
 
-We require `virtualenv` rather then `pipenv` or `venv`.
+We require `virtualenv` rather then `pipenv`.
 
 ## Create virtualenv
 
