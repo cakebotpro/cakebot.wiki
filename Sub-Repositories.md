@@ -9,3 +9,5 @@ Cakebot owns and maintains the following repositories/forks:
 * [wordcloud](https://github.com/cakebotpro/wordcloud) - Module for creating word clouds from Discord message history
 * [HypixelApiWrapper](https://github.com/cakebotpro/HypixelApiWrapper) - Hypixel API client.
 * [SteamStatus](https://github.com/cakebotpro/SteamStatus) - Steam status API wrapper.
+* [SortingAlgorithms](https://github.com/cakebotpro/SortingAlgorithms) (*Fork*) - Sorting algorithms written in and made for Python.
+* [skyblock](https://github.com/cakebotpro/skyblock) - Skyblock timers via @InventivetalentDev 's API
